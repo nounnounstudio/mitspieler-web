@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mitspieler: Neue Leute kennenlernen in Würzburg, über echte Spiele</title>
+<meta name="description" content="Freunde finden oder ein Date in Würzburg: Bei mitspieler lernst du Leute über 4 Gewinnt, Schach und Zeichnen kennen. Erst spielen, dann sehen. Jetzt kostenlos auf die Warteliste.">
+<link rel="canonical" href="https://mitspieler.app/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0C0A11">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mitspieler">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://mitspieler.app/">
+<meta property="og:title" content="mitspieler: Erst spielen. Dann sehen.">
+<meta property="og:description" content="Neue Leute in Würzburg kennenlernen, über echte Spiele statt Smalltalk. Freunde oder Date, du entscheidest.">
+<meta property="og:image" content="https://mitspieler.app/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="DE-BY"><meta name="geo.placename" content="Würzburg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "mitspieler", "url": "https://mitspieler.app/", "inLanguage": "de-DE"}, {"@type": "MobileApplication", "name": "mitspieler", "operatingSystem": "Android, iOS, Web", "applicationCategory": "SocialNetworkingApplication", "description": "Neue Leute kennenlernen über gemeinsame Spiele, als Freunde oder als Date. Start in Würzburg.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "NOUN Studio", "email": "nounnounstudio@gmail.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kostet Mitspieler etwas?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die App ist kostenlos. Wer mehr will, kann Mitspieler Plus abonnieren, etwa für exklusive Spiele und unbegrenzt viele Partien."}}, {"@type": "Question", "name": "Wann geht es los?", "acceptedAnswer": {"@type": "Answer", "text": "Sobald 500 Leute aus Würzburg auf der Warteliste stehen. Wir schreiben dir eine E-Mail, wenn es so weit ist."}}, {"@type": "Question", "name": "Ist das eine Dating-App?", "acceptedAnswer": {"@type": "Answer", "text": "Wir starten mit Freunde finden. Dating kommt kurz danach dazu, und auf jedem Profil steht, wer was sucht."}}, {"@type": "Question", "name": "Ich wohne nicht in Würzburg. Kann ich trotzdem mitmachen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Wähl bei der Anmeldung deine Stadt aus oder trag sie selbst ein. Sobald in einer Stadt 500 Leute auf der Warteliste stehen, startet mitspieler dort. Mit deinem Einladungslink bringst du deine Stadt schneller nach vorn."}}, {"@type": "Question", "name": "Ab welchem Alter?", "acceptedAnswer": {"@type": "Answer", "text": "Ab 18 Jahren."}}, {"@type": "Question", "name": "Muss ich gut spielen können?", "acceptedAnswer": {"@type": "Answer", "text": "Überhaupt nicht. Es geht ums Kennenlernen, nicht ums Gewinnen. Mit den Gesprächskarten gibt es sogar ganz ohne Wettkampf."}}]}]}</script>
+<link rel="preload" href="/fonts/pjs-800.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/pjs-400.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/pjs-600.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/pjs-700.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/pjs-800.woff2) format("woff2")}
+.ico{width:1.1em;height:1.1em;vertical-align:-.18em;display:inline-block;flex-shrink:0}
+.big-ico{width:56px;height:56px;color:var(--pink)}
+.game .ico{width:28px;height:28px;color:var(--pink)}
+.feat .ic .ico{width:24px;height:24px}
+*{-webkit-tap-highlight-color:transparent}
+:focus{outline:none}
+:focus-visible{outline:2px solid #FF3D77;outline-offset:2px}
+button:focus:not(:focus-visible),a:focus:not(:focus-visible),input:focus:not(:focus-visible){outline:none}
+
+:root{--bg:#0C0A11;--bg2:#14111B;--card:#1C1825;--card2:#251F31;--line:#2E2739;--ink:#F7F3FB;--soft:#A096AE;--dim:#6E6579;
+--pink:#FF3D77;--orange:#FF7A45;--teal:#14C8A8;--gold:#FFC93C;--violet:#8B5CF6;--grad:linear-gradient(135deg,#FF3D77,#FF7A45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;font:inherit;font-weight:800;font-size:16px;color:#fff;background:var(--grad);padding:16px 24px;border-radius:18px;box-shadow:0 10px 30px -12px rgba(255,61,119,.8);text-decoration:none;transition:transform .12s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:var(--card2);box-shadow:none}
+/* Nav */
+header{position:sticky;top:0;z-index:20;background:rgba(12,10,17,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:22px;letter-spacing:-.04em;text-decoration:none}
+.logo i{width:32px;height:32px;border-radius:10px;background:var(--grad);display:grid;place-items:center;font-style:normal;font-size:17px}
+header nav{display:flex;gap:22px;font-weight:700;font-size:14px;color:var(--soft)}
+header nav a{text-decoration:none}
+header .btn{padding:10px 16px;font-size:14px;border-radius:14px}
+@media(max-width:760px){header nav{display:none}}
+/* Hero */
+.hero{padding:64px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(255,61,119,.28),transparent 65%);top:-220px;right:-200px;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:36px}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,201,60,.14);color:var(--gold);font-weight:800;font-size:13px;padding:7px 13px;border-radius:99px}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:18px 0 16px}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--soft);font-weight:600;max-width:520px}
+.counter{margin-top:26px;background:var(--card);border-radius:20px;padding:16px 18px;max-width:460px}
+.counter .row{display:flex;justify-content:space-between;align-items:baseline;font-weight:800}
+.counter .row b{font-size:24px}
+.bar{height:10px;background:var(--card2);border-radius:99px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:var(--grad);border-radius:99px;transition:width 1s}
+.cta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+/* Phone */
+.phone{width:290px;height:590px;margin:0 auto;border-radius:44px;background:#000;padding:12px;box-shadow:0 40px 80px -30px rgba(255,61,119,.45),0 0 0 2px #2a2333;position:relative;transform:rotate(3deg)}
+.screen{width:100%;height:100%;border-radius:34px;background:var(--bg);overflow:hidden;position:relative;padding:14px 12px;display:flex;flex-direction:column}
+.scard{flex:1;border-radius:24px;position:relative;overflow:hidden;background:linear-gradient(160deg,#FFB199,#FF0844)}
+.scard .blur{position:absolute;inset:-20px;background:radial-gradient(circle at 50% 38%,#F2C6A0 0 22%,transparent 23%),radial-gradient(circle at 50% 95%,#FF7AA2 0 42%,transparent 43%);filter:blur(16px)}
+.scard .lock{position:absolute;top:14px;right:12px;background:rgba(255,255,255,.2);backdrop-filter:blur(6px);font-size:11px;font-weight:800;padding:5px 9px;border-radius:99px}
+.scard .inf{position:absolute;left:0;right:0;bottom:0;padding:14px;background:linear-gradient(transparent,rgba(8,6,12,.95))}
+.scard .inf b{font-size:24px}
+.chiprow{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.chiprow span{background:rgba(255,255,255,.16);font-size:10px;font-weight:800;padding:4px 7px;border-radius:8px}
+.chiprow .w{background:#fff;color:#111}
+.acts{display:flex;justify-content:center;gap:12px;padding:12px 0 2px}
+.acts span{width:44px;height:44px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:18px}
+.acts span.big{width:56px;height:56px;background:var(--grad);font-size:24px}
+.float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:9px 13px;font-weight:800;font-size:13px;box-shadow:0 14px 30px -14px #000;white-space:nowrap}
+@media(max-width:860px){.float{display:none}}
+/* Sections */
+section{padding:70px 0}
+h2{font-size:clamp(30px,4.6vw,44px);letter-spacing:-.03em;line-height:1.08;font-weight:800}
+.sub{color:var(--soft);font-weight:600;font-size:17px;margin-top:10px;max-width:600px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border-radius:24px;padding:24px}
+.step .n{width:40px;height:40px;border-radius:13px;background:var(--grad);display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.step h3{font-size:20px;margin-bottom:6px}
+.step p{color:var(--soft);font-weight:600}
+.games{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:30px}
+@media(max-width:760px){.games{grid-template-columns:repeat(2,1fr)}}
+.game{background:var(--card);border-radius:20px;padding:18px 14px;text-align:center;font-weight:800}
+.game span{display:block;font-size:34px;margin-bottom:6px}
+.game small{display:block;color:var(--dim);font-weight:700;font-size:12px;margin-top:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.feat{background:var(--card);border-radius:24px;padding:24px;display:flex;gap:16px;align-items:flex-start}
+.feat .ic{font-size:30px;width:56px;height:56px;border-radius:17px;background:var(--card2);display:grid;place-items:center;flex-shrink:0}
+.feat h3{font-size:18px;margin-bottom:4px}
+.feat p{color:var(--soft);font-weight:600;font-size:15px}
+.band{background:linear-gradient(135deg,rgba(255,61,119,.16),rgba(139,92,246,.16));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* Form */
+.formcard{background:var(--card);border-radius:28px;padding:28px;max-width:560px;margin:30px auto 0;border:1px solid var(--line)}
+label{display:block;font-size:12px;font-weight:800;color:var(--soft);text-transform:uppercase;letter-spacing:.07em;margin:16px 2px 8px}
+input[type=email],input[type=text],select{width:100%;padding:15px 16px;border-radius:16px;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit;font-size:16px;font-weight:700;outline:none}
+input:focus,select:focus{border-color:var(--pink)}
+select{appearance:none;-webkit-appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--soft) 50%),linear-gradient(135deg,var(--soft) 50%,transparent 50%);background-position:calc(100% - 22px) 52%,calc(100% - 16px) 52%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:44px}
+.hint{font-size:13px;color:var(--dim);font-weight:600;margin:8px 2px 0}
+.seg{display:flex;background:var(--bg2);border-radius:16px;padding:4px;gap:4px}
+.seg button{flex:1;border:none;background:none;color:var(--soft);font:inherit;font-weight:800;font-size:14px;padding:11px 4px;border-radius:12px;cursor:pointer}
+.seg button.on{background:#fff;color:#111}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14px;color:var(--soft);font-weight:600}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--pink);flex-shrink:0}
+.err{color:#FF8A95;font-weight:700;font-size:14px;margin-top:10px;min-height:20px}
+.done{text-align:center}
+.done .big{font-size:64px}
+.link{background:var(--bg2);border-radius:16px;padding:14px;font-weight:800;margin-top:14px;word-break:break-all;user-select:all}
+/* FAQ */
+details{background:var(--card);border-radius:20px;padding:18px 20px;margin-top:10px}
+summary{font-weight:800;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--pink);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--soft);font-weight:600;margin-top:10px}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--dim);font-weight:600;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;margin-right:16px}
+.note{font-size:13px;color:var(--dim);font-weight:600;margin-top:12px;text-align:center}
+.toast{opacity:0;pointer-events:none;position:fixed;left:50%;bottom:24px;transform:translate(-50%,160%);background:#fff;color:#111;font-weight:800;padding:12px 18px;border-radius:16px;transition:transform .35s,opacity .35s;z-index:50}
+.toast.on{transform:translate(-50%,0);opacity:1}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top" aria-label="mitspieler Startseite"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" style="flex-shrink:0;display:block"><defs><clipPath id="lgW"><circle cx="13.0" cy="18.0" r="12.2"/></clipPath></defs><circle cx="13.0" cy="18.0" r="12.2" fill="#FF3D77"/><circle cx="23.0" cy="18.0" r="12.2" fill="#FF8A3D"/><circle cx="23.0" cy="18.0" r="12.2" fill="#FFFFFF" clip-path="url(#lgW)"/></svg><span>mitspieler</span></a>
+  <nav><a href="#so-gehts">So geht's</a><a href="#spiele">Spiele</a><a href="#sicherheit">Sicherheit</a><a href="#cafes">Für Cafés</a></nav>
+  <a class="btn" href="#warteliste">Dabei sein</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="badge"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Startet zuerst in Würzburg</span>
+    <h1>Erst spielen.<br><span class="grad">Dann sehen.</span></h1>
+    <p class="lead">Lerne neue Leute über echte Spiele kennen: 4 Gewinnt, Schach, Zeichnen und mehr. Jedes Spiel macht das Foto schärfer. Für neue Freunde und später auch fürs Dating.</p>
+    <div class="counter"><div class="row"><span><b id="cnt">0</b> von 500 dabei</span><span class="grad" id="pct">0 %</span></div>
+      <div class="bar"><i id="bar" style="width:0"></i></div>
+      <div style="color:var(--soft);font-size:13px;font-weight:600;margin-top:8px">Sobald 500 Leute aus Würzburg dabei sind, geht die App dort live.</div></div>
+    <div class="cta"><a class="btn" href="#warteliste">Auf die Warteliste</a><a class="btn ghost" href="#so-gehts">So funktioniert's</a></div>
+  </div>
+  <div style="position:relative;padding:20px 0">
+    <div class="phone"><div class="screen">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b style="font-size:16px;display:flex;align-items:center;gap:5px"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex-shrink:0;display:block"><defs><clipPath id="lgP"><circle cx="7.2" cy="10.0" r="6.8"/></clipPath></defs><circle cx="7.2" cy="10.0" r="6.8" fill="#FF3D77"/><circle cx="12.8" cy="10.0" r="6.8" fill="#FF8A3D"/><circle cx="12.8" cy="10.0" r="6.8" fill="#FFFFFF" clip-path="url(#lgP)"/></svg>mitspieler</b><span style="font-size:11px;font-weight:800;color:var(--gold);background:rgba(255,201,60,.14);padding:4px 8px;border-radius:99px">120 Münzen</span></div>
+      <div class="scard"><div class="blur"></div><span class="lock"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Foto freispielen</span>
+        <div class="inf"><div class="chiprow"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2a4.6 4.6 0 0 1 5 4.8"/></svg>Freunde</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z"/></svg>Heute ab 19 Uhr</span></div><b>Lena 27</b><div class="chiprow"><span class="w"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>Spielepartner:in</span></div>
+        <div class="chiprow"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="8.5" cy="9.5" r="1.6"/><circle cx="12" cy="9.5" r="1.6"/><circle cx="15.5" cy="14.5" r="1.6" fill="currentColor"/><circle cx="12" cy="14.5" r="1.6" fill="currentColor"/></svg>4 Gewinnt</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 3.5 11 11l2 2 7.5-7.5a1.4 1.4 0 0 0-2-2z"/><path d="M10 12c-2.5 0-4 1.8-4 4 0 1.5-1 2.5-2.5 2.5C5 20.5 7 21 9 21c3 0 5-2.2 5-5z"/></svg>Zeichnen</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.5 6a3 3 0 0 0 5 0zM19 7l-2.5 6a3 3 0 0 0 5 0z"/></svg>Entweder-oder</span></div></div></div>
+      <div class="acts"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span class="big"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></span></div>
+    </div></div>
+    <div class="float" style="top:190px;left:-34px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 17h4"/></svg>Du gewinnst 4 Gewinnt</div>
+    <div class="float" style="top:320px;right:-30px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>Foto wird schärfer</div>
+    <div class="float" style="bottom:-4px;left:6px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg>Chat freigeschaltet</div>
+  </div>
+</div></div>
+
+<section id="so-gehts"><div class="wrap">
+  <h2>So einfach geht's</h2>
+  <p class="sub">Kein endloses Wischen nach Aussehen, kein „Hey, wie geht's?“. Ihr spielt euch frei.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>3 Spiele wählen</h3><p>Du suchst dir 3 Lieblingsspiele aus, dein Gegenüber auch. Drei davon werden ausgelost, von jedem ist mindestens eins dabei.</p></div>
+    <div class="step"><div class="n">2</div><h3>Spielen, wann du Zeit hast</h3><p>Ihr spielt abwechselnd, niemand muss gleichzeitig online sein. Nach jedem Spiel wird das Foto schärfer.</p></div>
+    <div class="step"><div class="n">3</div><h3>Chatten und treffen</h3><p>Nach 2 Spielen öffnet sich der Chat, nach 3 ist das Foto frei. Dann vielleicht eine Revanche in echt?</p></div>
+  </div>
+</div></section>
+
+<section id="spiele" class="band"><div class="wrap">
+  <h2>10 Spiele. Für Profis und für Gemütliche.</h2>
+  <p class="sub">Keine Lust auf Wettkampf? Mit den Gesprächskarten lernt ihr euch ganz ohne Gewinner kennen.</p>
+  <div class="games">
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="8.5" cy="9.5" r="1.6"/><circle cx="12" cy="9.5" r="1.6"/><circle cx="15.5" cy="14.5" r="1.6" fill="currentColor"/><circle cx="12" cy="14.5" r="1.6" fill="currentColor"/></svg></span>4 Gewinnt<small>3 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6.5" r="2.8"/><path d="M9.5 10.5h5L13.5 16h-3zM7.5 20.5h9l-1-4.5h-7z"/></svg></span>Blitz-Schach<small>8 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 3.5 11 11l2 2 7.5-7.5a1.4 1.4 0 0 0-2-2z"/><path d="M10 12c-2.5 0-4 1.8-4 4 0 1.5-1 2.5-2.5 2.5C5 20.5 7 21 9 21c3 0 5-2.2 5-5z"/></svg></span>Zeichnen & Raten<small>2 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="10" height="14" rx="2"/><path d="M9 4h9.5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H17"/></svg></span>Memory<small>3 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span>Tic-Tac-Toe<small>1 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6z"/></svg></span>Reaktions-Duell<small>30 Sek</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>Schätzduell<small>1 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11m0-6.5a1.5 1.5 0 0 1 3 0V11m0-4.5a1.5 1.5 0 0 1 3 0V14c0 4-2.5 7-6.5 7-3 0-4.6-1.6-6-4.2L3.5 14a1.5 1.5 0 0 1 2.6-1.5L8 15"/></svg></span>Wer würde eher…<small>1 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.5 6a3 3 0 0 0 5 0zM19 7l-2.5 6a3 3 0 0 0 5 0z"/></svg></span>Entweder-oder<small>1 Min</small></div>
+    <div class="game"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg></span>Gesprächskarten<small>2 Min</small></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Mehr als eine App</h2>
+  <div class="two">
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div><div><h3>Spieleabende in Würzburg</h3><p>Echte Abende in Partner-Cafés und Bars. Einfach vorbeikommen, auch ohne vorher zu spielen.</p></div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2a4.6 4.6 0 0 1 5 4.8"/></svg></div><div><h3>Duos: 2 gegen 2</h3><p>Bring jemanden mit und spielt zu zweit gegen ein anderes Duo. Perfekt für einen Spieleabend zu viert.</p></div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z"/></svg></div><div><h3>Heute Abend frei?</h3><p>Zeig, dass du spontan Zeit hast, und sieh, wer in der Nähe auch frei ist.</p></div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div><div><h3>Klare Absichten</h3><p>Neue Freunde, Spielepartner:in oder mehr: Auf jedem Profil steht, wer was sucht.</p></div></div>
+  </div>
+</div></section>
+
+<section id="sicherheit" class="band"><div class="wrap">
+  <h2>Sicher von Anfang an</h2>
+  <p class="sub">Damit sich alle wohlfühlen, besonders beim ersten Treffen.</p>
+  <div class="two">
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/></svg></div><div><h3>Verifizierte Profile</h3><p>Selfie-Abgleich für das blaue Häkchen, dazu das Studi-Häkchen per Uni-Mail.</p></div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 7.9 7 9.5 4-1.6 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3>Sicher-Treffen</h3><p>Eine Vertrauensperson weiß Bescheid, zur Check-in-Zeit fragt die App, ob alles gut ist.</p></div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></div><div><h3>Fairness-Anzeige</h3><p>Wer Partien verfallen lässt oder ghostet, wird weiter unten angezeigt.</p></div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></div><div><h3>Melden & Blockieren</h3><p>Mit einem Tipp. Unser Team prüft jede Meldung innerhalb von 24 Stunden.</p></div></div>
+  </div>
+</div></section>
+
+<section id="warteliste"><div class="wrap" style="text-align:center">
+  <h2>Sei von Anfang an <span class="grad">dabei</span></h2>
+  <p class="sub" style="margin:10px auto 0">Würzburg startet zuerst, deine Stadt kann die nächste sein. Trag dich ein. Wer 3 Freunde mitbringt, kommt beim Start zuerst rein und bekommt einen Monat Mitspieler Plus geschenkt.</p>
+  <div class="formcard" id="wl" style="text-align:left">
+    <form id="wform" novalidate>
+      <label for="em">Deine E-Mail</label><input type="email" id="em" placeholder="name@beispiel.de" autocomplete="email">
+      <label for="stadt">Deine Stadt</label><select id="stadt"><option selected>Würzburg</option><option>Aschaffenburg</option><option>Augsburg</option><option>Bamberg</option><option>Bayreuth</option><option>Berlin</option><option>Darmstadt</option><option>Erlangen</option><option>Frankfurt am Main</option><option>Fulda</option><option>Hamburg</option><option>Heilbronn</option><option>Kitzingen</option><option>Köln</option><option>Mannheim</option><option>München</option><option>Nürnberg</option><option>Regensburg</option><option>Schweinfurt</option><option>Stuttgart</option><option value="__andere">Andere Stadt eintragen …</option></select>
+      <div id="andereBox" hidden><label for="ort">Welche Stadt?</label><input type="text" id="ort" placeholder="z. B. Ochsenfurt" maxlength="60" autocomplete="address-level2"></div>
+      <p class="hint" id="stadtHint">Würzburg startet zuerst.</p>
+      <label>Was suchst du?</label>
+      <div class="seg" id="seg"><button type="button" class="on" data-v="freunde"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2a4.6 4.6 0 0 1 5 4.8"/></svg>Freunde</button><button type="button" data-v="dating"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg>Dating</button><button type="button" data-v="beides"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v4M12 16v4M4 12h4M16 12h4M7 7l2 2M15 15l2 2M17 7l-2 2M9 15l-2 2"/></svg>Beides</button></div>
+      <div class="check"><input type="checkbox" id="ok"><label for="ok" style="all:unset;cursor:pointer">Ich bin mindestens 18 und einverstanden, dass ich zum Start per E-Mail benachrichtigt werde. Abmelden geht jederzeit. <a href="/datenschutz.html">Datenschutz</a></label></div>
+      <div class="err" id="err"></div>
+      <button class="btn" style="width:100%;margin-top:6px" type="submit">Auf die Warteliste</button>
+    </form>
+  </div>
+  <p class="note">Vorschau: Anmeldungen werden in dieser Version nur auf deinem Gerät gespeichert.</p>
+</div></section>
+
+<section id="cafes" class="band"><div class="wrap">
+  <h2>Für Cafés & Bars in Würzburg</h2>
+  <p class="sub">Volle Tische an ruhigen Abenden: Wir bringen Spieleabende zu euch. Als Partner seid ihr kostenlos in der App, dafür legt ihr unsere Flyer aus.</p>
+  <div class="two">
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5v2M11 3.5v2"/></svg></div><div><h3>Kostenlos Partner werden</h3><p>Euer Lokal erscheint bei allen Spieleabenden in der App, mit Adresse und Partner-Zeichen.</p></div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><div><h3>Neue Stammgäste</h3><p>Gruppen von 6 bis 20 Leuten, die bleiben, trinken und wiederkommen.</p></div></div>
+  </div>
+  <div class="formcard" id="pc">
+    <form id="pform" novalidate>
+      <label for="pn">Name des Lokals</label><input type="text" id="pn" placeholder="z. B. Café am Markt">
+      <label for="pk">Ansprechperson & Telefon oder E-Mail</label><input type="text" id="pk" placeholder="Name, Kontakt">
+      <div class="err" id="perr"></div>
+      <button class="btn" style="width:100%;margin-top:6px" type="submit">Partner werden</button>
+    </form>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:760px">
+  <h2>Häufige Fragen</h2>
+  <details><summary>Kostet Mitspieler etwas?</summary><p>Nein. Die App ist kostenlos. Wer mehr will, kann Mitspieler Plus abonnieren, etwa für exklusive Spiele und unbegrenzt viele Partien.</p></details>
+  <details><summary>Wann geht es los?</summary><p>Sobald 500 Leute aus Würzburg auf der Warteliste stehen. Wir schreiben dir eine E-Mail, wenn es so weit ist.</p></details>
+  <details><summary>Ist das eine Dating-App?</summary><p>Wir starten mit Freunde finden. Dating kommt kurz danach dazu, und auf jedem Profil steht, wer was sucht.</p></details>
+  <details><summary>Ich wohne nicht in Würzburg. Kann ich trotzdem mitmachen?</summary><p>Ja. Wähl bei der Anmeldung deine Stadt aus oder trag sie selbst ein. Sobald in einer Stadt 500 Leute auf der Warteliste stehen, startet mitspieler dort. Mit deinem Einladungslink bringst du deine Stadt schneller nach vorn.</p></details>
+  <details><summary>Ab welchem Alter?</summary><p>Ab 18 Jahren.</p></details>
+  <details><summary>Muss ich gut spielen können?</summary><p>Überhaupt nicht. Es geht ums Kennenlernen, nicht ums Gewinnen. Mit den Gesprächskarten gibt es sogar ganz ohne Wettkampf.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>© 2027 Mitspieler · eine App von NOUN Studio · Kontakt: nounnounstudio@gmail.com</div>
+  <div><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* Startzahl der Warteliste: bei echtem Betrieb kommt die Zahl vom Server. */
+const SB="https://txrhemmhajuslbwdbkem.supabase.co",SBK="sb_publishable_gSxtHYw8jJ-pscCfQpMDgA_VHV9cfSU";
+async function rpc(fn,args){const r=await fetch(SB+"/rest/v1/rpc/"+fn,{method:"POST",headers:{"Content-Type":"application/json",apikey:SBK,Authorization:"Bearer "+SBK},body:JSON.stringify(args)});if(!r.ok)throw new Error(await r.text());return r.json()}
+const QS=new URLSearchParams(location.search);
+const QUELLE=(QS.get("von")||"").slice(0,40);const VON=(QS.get("e")||"").replace(/[^A-Z0-9]/gi,"").slice(0,12);
+const GOAL=500;
+let mode="freunde";
+function stadtWahl(){const v=$("#stadt").value,andere=v==="__andere";$("#andereBox").hidden=!andere;
+  $("#stadtHint").textContent=andere?"Trag deine Stadt ein. Bei 500 Anmeldungen startet mitspieler dort.":(v==="Würzburg"?"Würzburg startet zuerst.":`Sobald 500 Leute aus ${v} dabei sind, startet mitspieler auch dort.`);
+  if(andere)setTimeout(()=>$("#ort").focus(),50)}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),2400)}
+async function counter(){let n=0;try{n=await rpc("warteliste_anzahl",{p_stadt:"Würzburg"})}catch(e){}
+  $("#cnt").textContent=n;const p=Math.round(n/GOAL*100);$("#pct").textContent=p+" %";setTimeout(()=>$("#bar").style.width=Math.max(1,p)+"%",200)}
+document.querySelectorAll("#seg button").forEach(b=>b.onclick=()=>{mode=b.dataset.v;document.querySelectorAll("#seg button").forEach(x=>x.classList.toggle("on",x===b))});
+function showDone(d){const link="mitspieler.app/e/"+d.code;
+  $("#wl").innerHTML=`<div class="done"><div class="big"><svg class="ico big-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div><h3 style="font-size:24px">Du bist dabei!</h3>
+  <p style="color:var(--soft);font-weight:600;margin-top:6px">Wir melden uns an ${esc(d.email)}, sobald mitspieler in ${esc(d.ort)} startet.${d.ort==="Würzburg"?"":" Bei 500 Anmeldungen aus "+esc(d.ort)+" geht es dort los."}</p>
+  <p style="font-weight:800;margin-top:18px">Hol 3 Freunde dazu und komm zuerst rein:</p>
+  <div class="link">${link}</div>
+  <button class="btn" style="width:100%;margin-top:12px" id="cp">Link kopieren</button></div>`;
+  $("#cp").onclick=()=>{try{navigator.clipboard.writeText("https://"+link).then(()=>toast("Link kopiert"),()=>toast("Bitte Link markieren und kopieren"))}catch(e){toast("Bitte Link markieren und kopieren")}}}
+$("#stadt").onchange=stadtWahl;
+$("#wform").onsubmit=e=>{e.preventDefault();const em=$("#em").value.trim();const sel=$("#stadt").value;
+  const ort=sel==="__andere"?$("#ort").value.trim().replace(/\s+/g," "):sel;
+  if(sel==="__andere"&&(ort.length<2||!/^[\p{L}][\p{L}\s.'\/-]*$/u.test(ort))){$("#err").textContent="Bitte trag deine Stadt ein.";return}
+  if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em)){$("#err").textContent="Bitte gib eine gültige E-Mail-Adresse ein.";return}
+  if(!$("#ok").checked){$("#err").textContent="Bitte bestätige, dass du mindestens 18 bist und einverstanden bist.";return}
+  const bt=$("#wform button[type=submit]");bt.disabled=true;$("#err").textContent="";
+  rpc("warteliste_eintragen",{p_email:em,p_stadt:ort,p_modus:mode,p_quelle:QUELLE||null,p_von:VON||null}).then(r=>{
+    const d={email:em,ort:r.stadt||ort,mode,code:r.code};store("ms-wl",d);showDone(d);counter();toast("Du stehst auf der Warteliste")
+  }).catch(()=>{bt.disabled=false;$("#err").textContent="Das hat gerade nicht geklappt. Bitte versuch es gleich noch einmal."})};
+$("#pform").onsubmit=e=>{e.preventDefault();const n=$("#pn").value.trim(),k=$("#pk").value.trim();
+  if(!n||!k){$("#perr").textContent="Bitte Name des Lokals und einen Kontakt angeben.";return}
+  const pb=$("#pform button[type=submit]");pb.disabled=true;
+  rpc("partner_anfrage",{p_name:n,p_kontakt:k,p_nachricht:($("#pm")||{}).value||null}).then(()=>{
+  $("#pc").innerHTML=`<div class="done"><div class="big"><svg class="ico big-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5v2M11 3.5v2"/></svg></div><h3 style="font-size:22px">Danke, ${esc(n)}!</h3><p style="color:var(--soft);font-weight:600;margin-top:6px">Wir melden uns in den nächsten Tagen und schicken euch Flyer per Post.</p></div>`}).catch(()=>{pb.disabled=false;$("#perr").textContent="Das hat gerade nicht geklappt. Bitte versuch es gleich noch einmal."})};
+const saved=store("ms-wl");if(saved)showDone(saved);counter();
+</script>
+</body>
+</html>
