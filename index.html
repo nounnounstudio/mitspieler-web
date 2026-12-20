@@ -223,6 +223,7 @@ footer a{text-decoration:none;margin-right:16px}
   <p class="sub" style="margin:10px auto 0">Würzburg startet zuerst, deine Stadt kann die nächste sein. Trag dich ein. Wer 3 Freunde mitbringt, kommt beim Start zuerst rein und bekommt einen Monat Mitspieler Plus geschenkt.</p>
   <div class="formcard" id="wl" style="text-align:left">
     <form id="wform" novalidate>
+      <p id="plusHint" hidden style="margin:0 0 14px;background:#FFF1C2;color:#17101F;border-radius:14px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.4">Du kommst über einen Partner-Flyer: Mit dieser Anmeldung bekommst du zum Start 3 Monate mitspieler Plus geschenkt.</p>
       <label for="em">Deine E-Mail</label><input type="email" id="em" placeholder="name@beispiel.de" autocomplete="email">
       <label for="stadt">Deine Stadt</label><select id="stadt"><option selected>Würzburg</option><option>Aschaffenburg</option><option>Augsburg</option><option>Bamberg</option><option>Bayreuth</option><option>Berlin</option><option>Darmstadt</option><option>Erlangen</option><option>Frankfurt am Main</option><option>Fulda</option><option>Hamburg</option><option>Heilbronn</option><option>Kitzingen</option><option>Köln</option><option>Mannheim</option><option>München</option><option>Nürnberg</option><option>Regensburg</option><option>Schweinfurt</option><option>Stuttgart</option><option value="__andere">Andere Stadt eintragen …</option></select>
       <div id="andereBox" hidden><label for="ort">Welche Stadt?</label><input type="text" id="ort" placeholder="z. B. Ochsenfurt" maxlength="60" autocomplete="address-level2"></div>
@@ -276,6 +277,8 @@ const SB="https://txrhemmhajuslbwdbkem.supabase.co",SBK="sb_publishable_gSxtHYw8
 async function rpc(fn,args){const r=await fetch(SB+"/rest/v1/rpc/"+fn,{method:"POST",headers:{"Content-Type":"application/json",apikey:SBK,Authorization:"Bearer "+SBK},body:JSON.stringify(args)});if(!r.ok)throw new Error(await r.text());return r.json()}
 const QS=new URLSearchParams(location.search);
 const QUELLE=(QS.get("von")||"").slice(0,40);const VON=(QS.get("e")||"").replace(/[^A-Z0-9]/gi,"").slice(0,12);
+const PARTNER=["fantasy","esg","khg","dav","cairo","buecherei","international","fas-thws","stv-thws","stuv-uni"];
+if(PARTNER.includes(QUELLE)){const ph=document.getElementById("plusHint");if(ph)ph.hidden=false;}
 const GOAL=500;
 let mode="freunde";
 function stadtWahl(){const v=$("#stadt").value,andere=v==="__andere";$("#andereBox").hidden=!andere;
